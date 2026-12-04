@@ -68,8 +68,14 @@ toggle.addEventListener("change", async () => {
 });
 
 clearButton.addEventListener("click", async () => {
-  await chrome.storage.local.set({ [EVENTS_KEY]: [] });
+  await chrome.storage.local.set({
+    [EVENTS_KEY]: [],
+    interestProfile: [],
+    [FEEDBACK_KEY]: {}
+  });
+
   renderEvents([]);
+  renderInterestProfile([]);
 });
 
 chrome.storage.onChanged.addListener((changes, area) => {

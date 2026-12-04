@@ -54,3 +54,20 @@ Local Chrome Storage    RSS Feeds
                            v
                     Evaluation Metrics
 
+
+---
+
+## Screenshots
+
+### Curio Dashboard and Interest Profile
+
+![Curio Dashboard](screenshots/curio-dashboard.png)
+
+### Personalized Article Recommendations
+
+![Curio Recommendations](screenshots/recommendations.png)
+
+### Recommendation Evaluation
+
+![Curio Evaluation Metrics](screenshots/evaluation-metrics.png)
+
