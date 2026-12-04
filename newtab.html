@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Knowledge Space</title>
+  <link rel="stylesheet" href="src/newtab.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">✦</span><span>Curio</span></div>
+      <span class="privacy-label"><span class="dot"></span> Your data stays on this device</span>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">YOUR PERSONAL KNOWLEDGE SPACE</p>
+      <h1>Good browsing<br><em>starts with curiosity.</em></h1>
+      <p class="intro">A quieter, more thoughtful way to explore what interests you.</p>
+    </section>
+
+    <section class="control-panel">
+      <div>
+        <h2>Reading activity</h2>
+        <p id="tracking-status">Tracking is off. Nothing is being collected.</p>
+      </div>
+      <label class="switch" aria-label="Enable activity tracking">
+        <input id="tracking-toggle" type="checkbox">
+        <span class="slider"></span>
+      </label>
+    </section>
+
+    <section class="interest-panel">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">LEARNING FROM YOUR READING</p>
+          <h2>Your Interest Profile</h2>
+          <p class="interest-description">Topics that are emerging from your reading habits.</p>
+        </div>
+      </div>
+      <div id="interest-list" class="interest-list">
+        <p class="empty-interest">Your interests will appear here as you explore.</p>
+      </div>
+    </section>
+
+    <section class="recommendation-panel">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">CURATED AROUND YOUR CURIOSITY</p>
+          <h2>Recommended for you</h2>
+          <p class="recommendation-description">
+            Discover articles related to the topics you enjoy exploring.
+          </p>
+        </div>
+      </div>
+
+      <div id="recommendation-list" class="recommendation-list">
+        <p class="empty-recommendations">
+          Your personalized recommendations will appear here.
+        </p>
+      </div>
+    </section>
+
+    <section class="evaluation-panel">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">MEASURING RECOMMENDATION QUALITY</p>
+          <h2>Recommendation Evaluation</h2>
+          <p class="interest-description">
+            Metrics based on your relevance feedback.
+          </p>
+        </div>
+      </div>
+
+      <div id="evaluation-metrics" class="evaluation-metrics">
+        <p>Rate recommended articles to begin evaluating Curio.</p>
+      </div>
+    </section>
+
+    <section class="section-heading">
+      <div>
+        <p class="eyebrow">YOUR RECENT ACTIVITY</p>
+        <h2>A little trail of curiosity</h2>
+      </div>
+      <button id="clear-button" class="text-button">Clear activity</button>
+    </section>
+
+    <section id="activity-list" class="activity-list">
+      <div class="empty-state">
+        <div class="empty-icon">↗</div>
+        <h3>Your reading journey starts here</h3>
+        <p>Enable tracking, visit a few pages, and your local activity will appear here.</p>
+      </div>
+    </section>
+
+    <footer>Prototype 0.1 · Local-first by design</footer>
+  </main>
+  <script src="src/recommender.js"></script>
+  <script src="src/evaluation.js"></script>
+  <script src="src/feed-config.js"></script>
+  <script src="src/rss.js"></script>
+  <script src="src/newtab.js"></script>
+</body>
+</html>

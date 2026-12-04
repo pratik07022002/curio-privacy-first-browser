@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Backup files
+*.backup
+*.backup2
+*.bak
+
+# Dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.*
+
+# Temporary files
+*.log

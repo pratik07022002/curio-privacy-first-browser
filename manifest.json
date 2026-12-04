@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Privacy-First Intelligent Browser",
+  "version": "0.1.0",
+  "description": "A local-first reading activity and knowledge discovery prototype.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.nature.com/*",
+    "https://spectrum.ieee.org/*",
+    "https://www.nasa.gov/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "src/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "action": {
+    "default_title": "Privacy-First Browser"
+  }
+}
