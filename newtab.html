@@ -54,6 +54,10 @@
         </div>
       </div>
 
+      <p id="learning-indicator" class="learning-indicator">
+        Learning from your feedback: 0 articles rated
+      </p>
+
       <div id="recommendation-list" class="recommendation-list">
         <p class="empty-recommendations">
           Your personalized recommendations will appear here.
@@ -82,7 +86,12 @@
         <p class="eyebrow">YOUR RECENT ACTIVITY</p>
         <h2>A little trail of curiosity</h2>
       </div>
-      <button id="clear-button" class="text-button">Clear activity</button>
+      <div class="activity-actions">
+        <button id="reset-learning-button" class="text-button">
+          Reset learning
+        </button>
+        <button id="clear-button" class="text-button">Clear activity</button>
+      </div>
     </section>
 
     <section id="activity-list" class="activity-list">
@@ -99,6 +108,9 @@
   <script src="src/evaluation.js"></script>
   <script src="src/feed-config.js"></script>
   <script src="src/rss.js"></script>
-  <script src="src/newtab.js"></script>
+  <script src="dist/semantic.bundle.js"></script>
+<script src="src/hybrid-recommender.js"></script>
+<script src="src/embedding-cache.js"></script>
+<script src="src/newtab.js"></script>
 </body>
 </html>

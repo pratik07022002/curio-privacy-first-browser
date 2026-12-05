@@ -255,3 +255,14 @@ footer { margin-top: 42px; color: #9aa5aa; font-size: 10px; text-align: center; 
   color: #315c53;
   font-size: 14px;
 }
+
+.learning-indicator {
+  margin: 14px 0 18px;
+  padding: 10px 14px;
+  border-left: 3px solid var(--accent-color, #6c8cff);
+  border-radius: 6px;
+  background: rgba(108, 140, 255, 0.08);
+  color: var(--text-secondary, #a0a0a0);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
